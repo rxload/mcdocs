@@ -1,0 +1,33 @@
+site_name: Minecraft Modding Course
+site_description: Aprende a crear mods desde cero para Fabric y NeoForge.
+site_author: Midnight Studios
+
+theme:
+  name: material
+  language: es
+  palette:
+    # Tema oscuro por defecto (estilo gamer/dev)
+    scheme: slate
+    primary: green
+    accent: light green
+  features:
+    - navigation.tabs           # Menú superior por módulos
+    - navigation.sections       # Secciones en la barra lateral
+    - navigation.top            # Botón para volver arriba
+    - search.suggest            # Búsqueda inteligente
+    - search.highlight          # Resaltar resultados
+    - content.code.copy         # Botón para copiar código
+  icon:
+    repo: fontawesome/brands/github
+
+# Estructura de tu curso (Navegación)
+nav:
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition                  # Cajas de avisos (tips, warnings)
+  - pymdownx.superfences        # Soporte avanzado de código
+  - pymdownx.tabbed:            # Pestañas para Fabric vs NeoForge
+      alternate_style: true
